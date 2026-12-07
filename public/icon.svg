@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#0B1026"/>
+  <rect x="44" y="44" width="424" height="424" rx="72" fill="#131A38" stroke="#2DD4BF" stroke-width="10"/>
+  <!-- Labyrinth geometry -->
+  <path d="M128 128 H384 V216 H216 V296 H384 V384 H128 V216 H172" fill="none" stroke="#A78BFA" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M296 128 V172 M296 296 V340" fill="none" stroke="#2DD4BF" stroke-width="22" stroke-linecap="round"/>
+  <!-- Luminous Prism Core -->
+  <polygon points="256,220 292,256 256,292 220,256" fill="#2DD4BF"/>
+  <circle cx="128" cy="128" r="18" fill="#F472B6"/>
+  <circle cx="384" cy="384" r="18" fill="#2DD4BF"/>
+</svg>

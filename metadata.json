@@ -1,0 +1,6 @@
+{
+  "name": "Prismweave Maze",
+  "description": "An offline-first 2030 spatial maze puzzle game featuring five tactile pattern realms, bilateral mirror physics, orbital echoes, and procedural seeds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
